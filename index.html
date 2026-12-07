@@ -1,152 +1,289 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NOVA STORE</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
 
+  </head>
+  <body>
     <!-- Header Section - NOVA STORE - Developed by Abdulrahim -->
 
     <header class="main-header">
-        <div class="header-container">
+      <div class="header-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <span class="logo-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2 20 6.5v11L12 22 4 17.5v-11L12 2Z" />
+              <path d="m4 6.5 8 5 8-5M12 11.5V22" />
+            </svg>
+          </span>
+          <span>NOVA STORE</span>
+        </a>
 
-            <!-- Logo -->
-            <a href="index.html" class="logo">
-                <span class="logo-icon">
-                    <svg viewBox="0 0 24 24" fill="none"
-                         stroke="currentColor" stroke-width="2.5"
-                         stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2 20 6.5v11L12 22 4 17.5v-11L12 2Z"/>
-                        <path d="m4 6.5 8 5 8-5M12 11.5V22"/>
-                    </svg>
-                </span>
-                <span>NOVA STORE</span>
-            </a>
+        <!-- Navigation -->
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-            <!-- Navigation -->
-            <nav class="main-nav">
-                <a href="index.html">Home</a>
-                <a href="catalogue.html">Catalogue</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
-            </nav>
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <!-- Search -->
+          <form class="search-box" action="catalogue-search.html">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m16 16 5 5" />
+            </svg>
+            <input
+              type="search"
+              name="q"
+              placeholder="Search headphones, lamps..."
+            />
+          </form>
 
-            <!-- Header Actions -->
-            <div class="header-actions">
+          <!-- Account -->
+          <a href="login.html" class="header-link">
+            <span>Log In</span>
+          </a>
+          <a href="register.html" class="header-link">
+            <span>Register</span>
+          </a>
 
-                <!-- Search -->
-                <form class="search-box" action="catalogue-search.html">
-                    <svg viewBox="0 0 24 24" fill="none"
-                         stroke="currentColor" stroke-width="2.2"
-                         stroke-linecap="round">
-                        <circle cx="11" cy="11" r="7"/>
-                        <path d="m16 16 5 5"/>
-                    </svg>
-                    <input type="search" name="q"
-                           placeholder="Search headphones, lamps...">
-                </form>
+          <!-- Cart -->
+          <a href="cart.html" class="header-link cart-link">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 7h12l1 14H5L6 7Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+            </svg>
+            <span>Cart</span>
+            <span class="cart-count">2</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section - NOVA STORE - Developed by Abdulrahim -->
+    
+    <section class="hero-section">
+        <div class="hero-container">
+        <h1>Precision gear for focused work and clear sound.</h1>
+        <p>
+          Discover acoustic headphones, tactile mechanical keyboards, and
+          architectural desk lighting engineered for modern Egyptian workspaces.
+        </p>
+        <div class="btns-hero">
+          <a href="catalogue.html" class="btn-hero">Shop Now</a>
+          <a href="about.html" class="btn-hero secBtn">Our Store</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="images/banners/hero-image.png" alt="Hero Image" />
+      </div>
+    </section>
+    <!-- Hero Section - NOVA STORE - Developed by Abdulrahim -->
 
-                <!-- Account -->
-                <a href="login.html" class="header-link">
-                    
-                    <span>Log In</span>
-                </a>
-                <a href="register.html" class="header-link">
-                    
-                    <span>Register</span>
-                </a>
+    <!-- Category Section - NOVA STORE - Developed by Abdulrahim -->
+    <section class="category-section">
+      <div class="category-container">
+        <h2>Shop by Category</h2>
+        <p>Curated hardware across three core collections.</p>
+        <div class="category-flex">
+         <div class="category-card">
+            <img src="images/audio-icon.png" alt="Audio & Sound" />
+            <h3>Audio & Sound</h3>
+            <p>High-fidelity headphones and speakers for immersive sound.</p>
+          </div>
+          <div class="category-card">
+            <img src="images/keyboard-icon.png" alt="Desk & Workspace" />
+            <h3>Desk & Workspace</h3>
+            <p>Ergonomic desks, chairs, and accessories for productive work.</p>
+          </div>
+          <div class="category-card">
+            <img src="images/lighting-icon.png" alt="Smart Lighting" />
+            <h3>Smart Lighting</h3>
+            <p>Intelligent lighting solutions to enhance your environment.</p>
+          </div>
 
-                <!-- Cart -->
-                <a href="cart.html" class="header-link cart-link">
-                    <svg viewBox="0 0 24 24" fill="none"
-                         stroke="currentColor" stroke-width="2.2"
-                         stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M6 7h12l1 14H5L6 7Z"/>
-                        <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
-                    </svg>
-                    <span>Cart</span>
-                    <span class="cart-count">2</span>
-                </a>
+         </div>
+        </div>
+      </div>
+    </section>
+    <!-- Category Section - NOVA STORE - Developed by Abdulrahim -->
 
+    <!-- Featured Products Section - NOVA STORE - Developed by Abdulrahim -->
+    <section class="featured-products-section">
+      <div class="featured-products-container">
+      <div class="featured-products-header">
+        <div class="title-products">
+
+            <h2>Featured Products</h2>
+            <p>Explore our handpicked selection of top-rated products.</p>
+        </div>
+        <div class="pruducts-btn">
+
+            <a href="catalogue.html" class="btn-view-all">View All Products</a>
+        </div>
+        </div> 
+        <div class="featured-products-flex">
+          <div class="product-card">
+            <img src="images/products/Product_1.jpeg" alt="Headphones" />
+            <h3>Acoustic Headphones</h3>
+            <p>$199.99</p>
+            <a href="product-detail.html" class="btn-product">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="images/products/Product_2.jpeg" alt="Keyboard" />
+            <h3>Mechanical Keyboard</h3>
+            <p>$149.99</p>
+            <a href="product-detail.html" class="btn-product">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="images/products/Product_3.jpeg" alt="Desk Lamp" />
+            <h3>Smart Desk Lamp</h3>
+            <p>$89.99</p>
+            <a href="product-detail.html" class="btn-product">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="images/products/Product_4.jpeg" alt="Desk Lamp" />
+            <h3>Smart Desk Lamp</h3>
+            <p>$89.99</p>
+            <a href="product-detail.html" class="btn-product">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section - NOVA STORE - Developed by Abdulrahim -->
+     <!-- local support section - NOVA STORE - Developed by Abdulrahim -->
+    <section class="local-support-section">
+    <h2>Why Choose NOVA STORE</h2>
+    <p>Built around reliable hardware, transparent EGP pricing, and local support.</p>
+    <div class="local-support-flex">
+    <div class="card-local">
+        <img src="images/banners/local_1.png" alt="local1">
+        <h4>Fast Nationwide Shipping</h4>
+        <p>Next-day delivery in Greater Cairo and 2–3 business days across all Egyptian governorates.</p>
+    </div>
+    <div class="card-local">
+        <img src="images/banners/local_2.png" alt="local2">
+        <h4>2-Year Local Warranty</h4>
+        <p>Every product includes an official replacement warranty serviced directly in Cairo.</p>
+    </div>
+    <div class="card-local">
+        <img src="images/banners/local_3.png" alt="local3">
+        <h4>Flexible Payment Options</h4>
+        <p>Pay with Cash on Delivery, Visa/Mastercard, or InstaPay with zero hidden fees.
+
+</p>
+</div>
+    </div>
+      </section>
+     <!-- local support section - NOVA STORE - Developed by Abdulrahim -->
+      <!-- offer section - NOVA STORE - Developed by Abdulrahim -->
+    <section class="offer-section">
+        <div class="offer-container">
+            <div class="offer-content">
+                <h2>Exclusive Offer: 20% Off Your First Order!</h2>
+                <p>Sign up for our newsletter and receive a special discount on your first purchase. Don't miss out on this limited-time offer!</p>
+                <a href="register.html" class="btn-offer">Sign Up Now</a>
+            </div>
+            <div class="offer-image">
+                <img src="images/banners/offer-image.png" alt="Exclusive Offer">
             </div>
         </div>
-    </header>
+    </section>
+      <!-- offer section - NOVA STORE - Developed by Abdulrahim -->
 
-<!-- Footer Section - NOVA STORE - Developed by Abdulrahim -->
+    <!-- Footer Section - NOVA STORE - Developed by Abdulrahim -->
 
-<footer class="main-footer">
-
-    <div class="footer-container">
-
+    <footer class="main-footer">
+      <div class="footer-container">
         <!-- Brand Information -->
         <div class="footer-column footer-brand">
-            <a href="index.html" class="footer-logo">
-                <span class="footer-logo-icon">N</span>
-                NOVA STORE
-            </a>
+          <a href="index.html" class="footer-logo">
+            <span class="footer-logo-icon">N</span>
+            NOVA STORE
+          </a>
 
-            <p>
-                Discover premium technology products designed
-                to make your everyday life smarter and easier.
-            </p>
+          <p>
+            Discover premium technology products designed to make your everyday
+            life smarter and easier.
+          </p>
 
-            <div class="footer-socials">
-                <a href="#" aria-label="Facebook">FB</a>
-                <a href="#" aria-label="Instagram">IG</a>
-                <a href="#" aria-label="LinkedIn">IN</a>
-            </div>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
         </div>
 
         <!-- Quick Links -->
         <div class="footer-column">
-            <h3>Quick Links</h3>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="catalogue.html">Catalogue</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
 
         <!-- Customer Service -->
         <div class="footer-column">
-            <h3>Customer Service</h3>
-            <ul>
-                <li><a href="login.html">My Account</a></li>
-                <li><a href="cart.html">Shopping Cart</a></li>
-                <li><a href="checkout.html">Checkout</a></li>
-                <li><a href="contact.html">Help & Support</a></li>
-            </ul>
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="login.html">My Account</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="contact.html">Help & Support</a></li>
+          </ul>
         </div>
 
         <!-- Categories -->
         <div class="footer-column">
-            <h3>Categories</h3>
-            <ul>
-                <li><a href="catalogue-category.html">Audio & Sound</a></li>
-                <li><a href="catalogue-category.html">Desk & Workspace</a></li>
-                <li><a href="catalogue-category.html">Smart Lighting</a></li>
-                <li><a href="catalogue.html">All Products</a></li>
-            </ul>
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="catalogue-category.html">Audio & Sound</a></li>
+            <li><a href="catalogue-category.html">Desk & Workspace</a></li>
+            <li><a href="catalogue-category.html">Smart Lighting</a></li>
+            <li><a href="catalogue.html">All Products</a></li>
+          </ul>
         </div>
+      </div>
 
-    </div>
-
-    <!-- Footer Bottom -->
-    <div class="footer-bottom">
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
         <p>&copy; 2026 NOVA STORE. All rights reserved.</p>
 
         <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
         </div>
-    </div>
-
-</footer>
-
-</body>
+      </div>
+    </footer>
+  </body>
 </html>
