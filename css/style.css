@@ -1049,3 +1049,170 @@ a {
         gap: 15px;
     }
 }
+/* ===== Start: Omar Dahshoury - About Page ===== */
+
+.od-about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Intro (dark blue like the hero) */
+.od-about-intro {
+  background-color: var(--color-background);
+  padding: 80px 0;
+  text-align: center;
+}
+.od-about-intro h1 {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  color: var(--color-surface);
+}
+.od-about-intro p {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+/* Story */
+.od-about-story {
+  padding: 80px 0;
+}
+.od-about-story-grid {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.od-about-story-grid > div:first-child {
+  flex: 1;
+}
+.od-about-story h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--color-primary);
+}
+.od-about-story p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+  color: var(--color-text-secondary);
+}
+.od-about-stats {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+}
+.od-about-stat {
+  flex: 1;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 28px 12px;
+  text-align: center;
+}
+.od-about-stat h3 {
+  font-size: 28px;
+  margin-bottom: 6px;
+  color: var(--color-primary);
+}
+.od-about-stat p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Values */
+.od-about-values {
+  background-color: var(--color-surface);
+  padding: 80px 0;
+}
+.od-about-values h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: var(--color-primary);
+}
+.od-about-values-flex {
+  display: flex;
+  gap: 30px;
+}
+.od-about-card {
+  flex: 1;
+  background-color: var(--background);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 28px 24px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.od-about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.od-about-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--color-navy);
+}
+.od-about-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+
+/* Call to action */
+.od-about-cta {
+  padding: 80px 0 0;
+  text-align: center;
+}
+.od-about-cta h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--color-navy);
+}
+.od-about-cta p {
+  margin-bottom: 24px;
+  color: var(--color-text-secondary);
+}
+.od-about-btn {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+.od-about-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+/* Mobile */
+@media (max-width: 850px) {
+  .od-about-story-grid,
+  .od-about-values-flex {
+    flex-direction: column;
+  }
+  .od-about-story-grid > div,
+  .od-about-stats {
+    width: 100%;
+  }
+}
+@media (max-width: 550px) {
+  .od-about-intro h1 {
+    font-size: 30px;
+  }
+  .od-about-stats {
+    flex-direction: column;
+  }
+}
+
+/* ===== End: Omar Dahshoury - About Page ===== */
+
