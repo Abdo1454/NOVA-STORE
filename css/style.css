@@ -863,7 +863,166 @@ a {
         /* <!-- Product Catalogue - Nova Store - Developed by Abdulrahim --> */
 
 
+  /* <!-- Contact Section - NOVA STORE - Developed by Abdulrahim --> */
 
+  
+      .material-symbols-outlined {
+        font-family: "Material Symbols Outlined";
+        font-weight: normal;
+        font-style: normal;
+        font-size: 22px;
+        line-height: 1;
+        display: inline-block;
+        vertical-align: middle;
+        -webkit-font-feature-settings: "liga";
+        font-feature-settings: "liga";
+      }
+
+      /* Promo bar */
+      .promo-bar {
+        background: #111827;
+        color: #fff;
+        text-align: center;
+        padding: 10px 16px;
+        font-size: 0.875rem;
+      }
+
+      /* Breadcrumb */
+      .breadcrumb {
+        max-width: 1200px;
+        margin: 24px auto 0;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 0.875rem;
+        color: #6b7280;
+      }
+      .breadcrumb a { color: inherit; text-decoration: none; }
+      .breadcrumb a:hover { text-decoration: underline; }
+      .breadcrumb .current { color: #111827; font-weight: 600; }
+
+      /* Page layout */
+      .contact-page {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 24px 20px 64px;
+      }
+      .contact-intro .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #4f46e5;
+      }
+      .contact-intro h1 { margin: 8px 0 12px; font-size: 2.25rem; }
+      .contact-intro p { max-width: 640px; color: #4b5563; line-height: 1.6; }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        gap: 32px;
+        margin-top: 32px;
+        align-items: start;
+
+      }
+      .card {
+        background:var(--color-background);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 28px;
+      }
+      .card-form {
+        background:var(--color-surface);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 28px;
+      }
+      .card h2 { margin: 0 0 6px; font-size: 1.35rem; }
+      .card .sub { margin: 0 0 20px; color: #6b7280; font-size: 0.925rem; }
+
+      /* Form */
+      .contact-form { display: grid; gap: 16px; background:var(--color-surface); border-radius: 16px; padding: 28px; }
+      .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .field { display: grid; gap: 6px; }
+      .field label { font-weight: 600; font-size: 0.9rem; }
+      .field label .optional { font-weight: 400; color: #9ca3af; }
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 10px;
+        font: inherit;
+        background:var(--color-surface);
+        box-sizing: border-box;
+      }
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        outline: 2px solid #4f46e5;
+        outline-offset: 1px;
+        border-color: transparent;
+      }
+      .privacy-note { margin: 0; font-size: 0.825rem; color: #6b7280; }
+      .submit-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 14px 24px;
+        border: 0;
+        border-radius: 10px;
+        background: #4f46e5;
+        color: #fff;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .submit-btn:hover { background: #4338ca; }
+
+      /* Side column */
+      .side-column { display: grid; gap: 24px; }
+      .Support-title { margin: 0 0 6px; font-size: 1.35rem; color: var(--color-primary); }
+      .info-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+      .info-list li { display: flex; gap: 14px; }
+      .info-icon {
+        flex: none;
+        width: 110px;
+        height: 42px;
+        border-radius: 10px;
+        background: #eef2ff;
+        /* width: fit-content; */
+        color: #4f46e5;
+        display: grid;
+        place-items: center;
+      }
+      .info-list h3 { margin: 0 0 2px; font-size: 0.95rem; color: var(--color-surface); font-weight: 600; }
+      .info-list p, .info-list a { margin: 0; color: #4b5563; font-size: 0.925rem; text-decoration: none; }
+
+      .care-card .tag {
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: #4f46e5;
+      }
+      .care-card h2 { margin-top: 6px; }
+      .care-card > p { color: #4b5563; line-height: 1.6; }
+      .check-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 10px; }
+      .check-list li { display: flex; align-items: center; gap: 10px; font-size: 0.925rem; color:var(--color-surface) }
+      .check-list .material-symbols-outlined { color: #16a34a; font-size: 20px; }
+
+      /* Footer extras */
+      .footer-note { text-align: center; font-size: 0.8rem; color: #9ca3af; margin: 4px 0 0; }
+
+      @media (max-width: 860px) {
+        .contact-grid { grid-template-columns: 1fr; }
+        .form-row { grid-template-columns: 1fr; }
+      }
+   
+  /* <!-- Contact Section - NOVA STORE - Developed by Abdulrahim --> */
 /* ==============================
    NOVA STORE - Footer
    Developed by Abdulrahim

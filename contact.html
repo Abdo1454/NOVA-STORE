@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVA STORE</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+  </head>
+  <body>
+    <!-- Header Section - NOVA STORE - Developed by Abdulrahim -->
+
+    <header class="main-header">
+      <div class="header-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <span class="logo-icon">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2 20 6.5v11L12 22 4 17.5v-11L12 2Z" />
+              <path d="m4 6.5 8 5 8-5M12 11.5V22" />
+            </svg>
+          </span>
+          <span>NOVA STORE</span>
+        </a>
+
+        <!-- Navigation -->
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <!-- Search -->
+          <form class="search-box" action="catalogue-search.html">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m16 16 5 5" />
+            </svg>
+            <input
+              type="search"
+              name="q"
+              placeholder="Search headphones, lamps..."
+            />
+          </form>
+
+          <!-- Account -->
+          <a href="login.html" class="header-link">
+            <span>Log In</span>
+          </a>
+          <a href="register.html" class="header-link">
+            <span>Register</span>
+          </a>
+
+          <!-- Cart -->
+          <a href="cart.html" class="header-link cart-link">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 7h12l1 14H5L6 7Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+            </svg>
+            <span>Cart</span>
+            <span class="cart-count">2</span>
+          </a>
+        </div>
+      </div>
+    </header>
+   <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="material-symbols-outlined" style="font-size: 18px">/</span>
+      <span class="current">Contact Us</span>
+    </nav>
+
+    <!-- Contact Section - NOVA STORE - Developed by Abdulrahim -->
+    <main class="contact-page">
+      <section class="contact-intro">
+        <h2 class="eyebrow">Customer Support</h2>
+        <h1>Contact Us</h1>
+        <p>
+          Have a question about an order, product specifications, or our 2-year
+          official warranty? Send us a message or visit our Zamalek showroom.
+        </p>
+      </section>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <section class="card-form">
+          <h2>Send Us a Message</h2>
+          <p class="sub">
+            Our Cairo support team typically replies within one business day.
+          </p>
+
+          <form class="contact-form"  method="post">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">
+                  Phone Number <span class="optional">(Optional)</span>
+                </label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="subject">Subject / Topic</label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a topic</option>
+                  <option>Order status</option>
+                  <option>Product question</option>
+                  <option>Warranty claim</option>
+                  <option>Returns &amp; exchanges</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <p class="privacy-note">
+              We never share your contact details with third parties.
+            </p>
+
+            <button type="submit" class="submit-btn">
+              <span class="material-symbols-outlined">send</span>
+              Send Message
+            </button>
+          </form>
+        </section>
+
+        <!-- Side column -->
+        <aside class="side-column">
+          <section class="card">
+            <h2 class="Support-title">Cairo Showroom &amp; Support</h2>
+            <ul class="info-list" style="margin-top: 20px">
+              <li>
+                <span class="info-icon"><span class="material-symbols-outlined">location_on</span></span>
+                <div>
+                  <h3>Cairo Showroom</h3>
+                  <p>14 Brazil St, Zamalek, Cairo, Egypt</p>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon"><span class="material-symbols-outlined">mail</span></span>
+                <div>
+                  <h3>Customer Support</h3>
+                  <a href="mailto:support@novastore.eg">support@novastore.eg</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon"><span class="material-symbols-outlined">call</span></span>
+                <div>
+                  <h3>Phone</h3>
+                  <a href="tel:+20227358410">+20 2 2735 8410</a>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon"><span class="material-symbols-outlined">schedule</span></span>
+                <div>
+                  <h3>Working Hours</h3>
+                  <p>Sun – Thu: 9:00 AM – 6:00 PM</p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="card care-card">
+            <span class="tag">After-Sales Care</span>
+            <h2 class="Support-title">Warranty &amp; Returns</h2>
+            <p>
+              Every NOVA STORE order includes a 2-year official local warranty
+              and 14-day hassle-free returns handled directly at our Zamalek
+              hub.
+            </p>
+            <ul class="check-list">
+              <li><span class="material-symbols-outlined">*</span>Same-day email response on business days</li>
+              <li><span class="material-symbols-outlined">*</span>Direct hardware replacement in Cairo</li>
+              <li><span class="material-symbols-outlined">*</span>Free pickup for eligible warranty claims</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+
+    
+    <!-- Footer Section - NOVA STORE - Developed by Abdulrahim -->
+
+    <footer class="main-footer">
+      <div class="footer-container">
+        <!-- Brand Information -->
+        <div class="footer-column footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-logo-icon">N</span>
+            NOVA STORE
+          </a>
+
+          <p>
+            Discover premium technology products designed to make your everyday
+            life smarter and easier.
+          </p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="login.html">My Account</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="contact.html">Help & Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-column">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="catalogue-category.html">Audio & Sound</a></li>
+            <li><a href="catalogue-category.html">Desk & Workspace</a></li>
+            <li><a href="catalogue-category.html">Smart Lighting</a></li>
+            <li><a href="catalogue.html">All Products</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 NOVA STORE. All rights reserved.</p>
+
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
