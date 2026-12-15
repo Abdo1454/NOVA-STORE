@@ -944,8 +944,314 @@ a {
 }
 
         /* <!-- Product Catalogue - Nova Store - Developed by Abdulrahim --> */
+  /* Page: Filtered catalogue - shows only the Audio & Sound category */
+
+  /* ==========================================================
+   Catalogue page rules - PASTE INTO YOUR css/style.css
+   (reuses .visually-hidden, .breadcrumb, .eyebrow, .submit-btn,
+   .main-nav a.active from the contact page rules)
+   ========================================================== */
 
 
+   /* ==================================================
+   NOVA STORE - Catalogue Pages
+   Supplementary styles. Keep the shared style.css.
+   Developed by Abdulrahim
+================================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.product-catalogue {
+  padding: 32px 20px 72px;
+  background:  #f8f9fb;
+}
+
+.catalogue-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  width: min(1200px, 100%);
+  margin: 0 auto 28px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: var(--color-primary, #2563eb);
+  text-decoration: none;
+}
+
+.catalogue-intro {
+  margin-bottom: 28px;
+}
+
+.catalogue-intro h1 {
+  margin: 0 0 8px;
+  color: var(--color-navy, #111827);
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.catalogue-intro p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.catalogue-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.filter-section,
+.product-card,
+.empty-state {
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: 14px;
+}
+
+.filter-section {
+  padding: 22px;
+}
+
+.filter-section h2 {
+  margin: 0 0 20px;
+  color: var(--color-navy, #111827);
+  font-size: 20px;
+}
+
+.filter-group {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.filter-group h3,
+.filter-group label {
+  margin: 0;
+  color: var(--color-navy, #111827);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.search-input,
+.search-box input,
+.sort-form select {
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  color: #111827;
+  font: inherit;
+}
+
+.filter-links {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.filter-links a {
+  color: #475569;
+  text-decoration: none;
+}
+
+.filter-links a:hover,
+.filter-links a:focus-visible {
+  color: var(--color-primary, #2563eb);
+}
+
+.apply-filters,
+.product-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-primary, #2563eb);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-products {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.results-count {
+  margin: 0;
+  color: #475569;
+  font-weight: 600;
+}
+
+.sort-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sort-form label {
+  color: #475569;
+  font-weight: 600;
+}
+
+.products-catalogue {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 14px;
+}
+
+.product-image-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #f1f5f9;
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.product-category-label {
+  margin: 14px 0 6px;
+  color: var(--color-primary, #2563eb);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.product-card h3 {
+  margin: 0 0 8px;
+  color: var(--color-navy, #111827);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.product-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-price {
+  margin: 0 0 8px;
+  color: var(--color-navy, #111827);
+  font-weight: 700;
+}
+
+.product-description {
+  flex: 1;
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.empty-state {
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.empty-state-icon {
+  margin-bottom: 12px;
+  color: var(--color-primary, #2563eb);
+  font-size: 44px;
+}
+
+.empty-state h2 {
+  margin: 0 0 10px;
+  color: var(--color-navy, #111827);
+}
+
+.empty-state p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+  .products-catalogue {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .catalogue-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-section {
+    order: 0;
+  }
+
+  .catalogue-results {
+    order: 1;
+  }
+
+  .header-products {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .product-catalogue {
+    padding: 22px 14px 48px;
+  }
+
+  .products-catalogue {
+    grid-template-columns: 1fr;
+  }
+
+  .sort-form {
+    width: 100%;
+  }
+
+  .sort-form select {
+    flex: 1;
+  }
+}
+
+
+/* ==================================================
+   NOVA STORE - Catalogue Pages
+   Supplementary styles. Keep the shared style.css.
+   Developed by Abdulrahim
+================================================== */
   /* <!-- Contact Section - NOVA STORE - Developed by Abdulrahim --> */
 
   
